@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+# 最小示例：三页，演示页型和 deck.yaml 的写法
+meta:
+  title: 一份不花哨的演示
+  author: 你的名字 · 你的单位
+palette: navy
+density: teaching
+
+pages:
+  - type: cover
+    title: 一份不花哨的演示
+    subtitle: 用 pptStyle 生成
+    author: 你的名字 · 你的单位
+    thesis: 先把结构理清，再谈设计
+    keywords: 结构 · 版式 · 语言
+
+  - type: cards
+    title: 三件事决定一份 PPT 好不好
+    kicker: 开场
+    items:
+      - n: 1
+        head: 结构
+        lines: [一页只说一件事, 页型顺序承载叙事]
+      - n: 2
+        head: 版式
+        lines: [颜色不超过一屏能数清, 字号只用几档]
+      - n: 3
+        head: 语言
+        lines: [标题写判断不写名词, 每页留一句人话]
+
+  - type: takeaway
+    title: 小结
+    kicker: 收尾
+    head: 带走三句话
+    lines:
+      - 结构先定，版式后定，语言最后打磨
+      - 颜色和字号越少，越不像模板
+      - 每页都要能回答：这页想让听众记住什么
+    closing: 做完先自己讲一遍，讲不顺的地方就是该改的地方。

@@ -1,0 +1,82 @@
+# PPT Style · 设计令牌
+# 单位全部为 pt（1pt = 1/72 in）；画布 960×540pt = 13.333×7.5in
+# 数值来源：一份数据挖掘课程的 20 份课件、998 页，逐页量字体、字号、色值与矩形坐标
+
+page:
+  w: 960
+  h: 540
+
+palette:
+  paper: "#FFFFFF"   # 底色，永远是白，不用米色/浅灰做整页底
+  ink:   "#003366"   # 主标题、深色板块、粗分隔线
+  ink2:  "#002A52"   # 深色块的渐变收尾（比 ink 暗一档，肉眼几乎看不出）
+  blue:  "#336699"   # 强调条、封面带、次级表头
+  blue2: "#2C5B85"   # 封面带的渐变收尾
+  code:  "#0F2440"   # 代码块底，比 ink 更深一档，用来区分“这段是代码”
+  amber: "#B7791F"   # 解释块左侧竖条（“每一行在做什么”），全篇少用
+  panel: "#F4F6FA"   # 卡片底、通栏结论条
+  line:  "#D9DFEA"   # 1px 描边，只用于卡片和表格
+  text:  "#333333"   # 正文
+  muted: "#5A6B8C"   # 面包屑、页脚、次要说明
+  faint: "#8A97AD"   # 封面关键词行、极次要信息
+  mark:  "#C0392B"   # 只允许极小面积（如“本讲”两个字），全篇不超过 3 处
+
+font:
+  heading: "Noto Sans SC"   # 原作为汉仪旗黑（商业字体，不可分发），开源版落思源黑体
+  body:    "Noto Sans SC"
+  latin:   "Arial"
+  mono:    "Consolas"       # 代码块；原作是等宽西文 + 旗黑中文
+
+type:
+  cover:   30.0   # 封面主标题
+  display: 40.5   # 板块导航页的大标题
+  display_s: 31.6 # 下讲预告页的课题名
+  h1:      24.0   # 页标题
+  lead:    19.6   # 封面署名、板块编号
+  sub:     18.0   # 板块副标题
+  h2:      16.6   # 卡片标题、表头
+  h2s:     15.9   # 小节标题、副标题（比 h2 低半档，原件里用得最多的一档）
+  h3:      15.0   # 行标签、小节名
+  num:     22.6   # 编号圆里的数字
+  body:    14.2   # 正文
+  small:   13.6   # 次要正文
+  caption: 12.9   # 页码、注释
+  code:    12.5   # 代码块正文
+
+grid:
+  margin_x: 45          # 内容区左边界；右边界 915
+  content_w: 870
+  header_rule_y: 66.9   # 页眉细线
+  header_rule_h: 1.1
+  header_inset: 0       # 细线与内容区左边缘对齐（原件那里缩了 12.8，是 WPS 默认内边距，不是设计意图）
+  title_inset: 0        # 标题与内容区左边缘对齐
+  title_center_y: 35    # 标题行中线
+  kicker_center_y: 36.1
+  footer_center_y: 520.5
+  body_top: 97.5        # 页眉线以下内容起点
+  accent_w: 4.6         # 卡片/面板左侧那条蓝色竖条，全篇唯一的“强调线”
+  card_radius: 7.0      # 卡片、通栏条的圆角；表格单元格不用圆角
+
+# ---- 色卡预设：整套替换，不允许在预设之外新增颜色 ----
+presets:
+  navy: {}   # 原版，等同 palette 默认值
+  ink:       # 学术/答辩：去掉暖色，蓝变灰蓝，对比更硬
+    ink:   "#1A1A1A"
+    ink2:  "#101010"
+    blue:  "#4A5568"
+    blue2: "#3E4756"
+    panel: "#F2F3F5"
+    line:  "#DCDFE4"
+    text:  "#262626"
+    muted: "#6B7280"
+    faint: "#9AA0A6"
+  warm:      # 汇报/路演：墨绿主色，纸感更温和
+    ink:   "#1F3B2C"
+    ink2:  "#16301F"
+    blue:  "#4E7A5E"
+    blue2: "#446B50"
+    panel: "#F5F4EF"
+    line:  "#DDD9CD"
+    text:  "#33322D"
+    muted: "#6E6A5E"
+    faint: "#9A958A"
